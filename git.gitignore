@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.env # IMPORTANT: Do NOT commit your .env file!
+*.db # IMPORTANT: Do NOT commit your database file!
